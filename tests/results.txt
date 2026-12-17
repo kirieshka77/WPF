@@ -1,0 +1,38 @@
+OK 1 login window shown
+OK 2 invalid password
+OK 3 guest catalog
+OK 4 guest cannot access orders
+OK 5 client name
+OK 6 client cannot write
+OK 7 client catalog
+OK 8 manager controls
+OK 9 combined search
+OK 10 sort preserved
+OK 11 orders and items
+OK 12 manager cannot delete orders
+OK 13 back to search
+OK 14 admin controls
+OK 15 prices and threshold
+OK 16 photo and fallback
+OK 17 sort 1
+OK 18 sort 2
+OK 19 sort 3
+OK 20 sort 4
+OK 21 sort 5
+OK 22 sort 6
+OK 23 prefill product
+OK 24 negative price
+OK 25 fraction of kopeck
+OK 26 negative stock
+OK 27 linked item protected
+OK 28 image size limit
+OK 29 insert product
+OK 30 replace photo and edit
+OK 31 prefill order
+OK 32 create order
+OK 33 edit order
+OK 34 unknown product
+OK 35 transaction rollback
+OK 36 invalid dates
+OK 37 delete order then product
+OK 38 database integrity
